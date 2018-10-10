@@ -1,1 +1,3 @@
-Welcome to the University-C-plusplus-labs wiki!
+Here you can find tasks for each lab
+
+Здесь вы можете найти задания для каждой лабы
