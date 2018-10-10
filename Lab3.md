@@ -1,3 +1,3 @@
-Task: Find all polindromes between x and y
+Task: Find all polindromes between x and y.
 
-Задание: Найдите все полиндромы между x и y
+Задание: Найдите все полиндромы между x и y.
